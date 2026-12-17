@@ -1,4 +1,4 @@
-#EXTM3U
+﻿#EXTM3U
 
 # ========================================================
 #              1. SINHALA SUBTITLE MOVIES
@@ -29,19 +29,19 @@ https://bot.cinerustreams.com/dashstream/1046/manifest.mpd
 https://cs06.zedacloud.xyz/Pennu%20Case%20(2026)%20Malayalam%20WEB-%5BCineSubz.co%5D-720p.mp4?play=true
 
 #EXTINF:-1 media-type="movie" tvg-name="Scene (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/11/Scene-2026-WEB-342x513.jpg" group-title="Sinhala Subtitle Movies",Scene (2026)
-https://cs07.zedacloud.xyz/Scene%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/982/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Haiku (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/11/7kdhwEauV07gbHXdlBtVp6AhqZk-342x513.jpg" group-title="Sinhala Subtitle Movies",Haiku (2026)
-https://cs07.zedacloud.xyz/Haiku%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/944/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Anbil Avan (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/11/4sMOtNG5oMNfBOc3WwWYzEJ3tnw-342x513.jpg" group-title="Sinhala Subtitle Movies",Anbil Avan (2026)
-https://cs07.zedacloud.xyz/Anbil%20Avan%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/932/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Baththa (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/10/cWY636zXGECkRHbrqhQdFyP9n69.jpg" group-title="Sinhala Subtitle Movies",Baththa (2026)
-https://cs07.zedacloud.xyz/Baththa%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/796/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Immortal (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/11/9wGj5f5AAOVZ8nHvEy5SaHlmogH.jpg" group-title="Sinhala Subtitle Movies",Immortal (2026)
-https://cs07.zedacloud.xyz/Immortal%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/831/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Dorothy (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/10/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg" group-title="Sinhala Subtitle Movies",Dorothy (2026)
 https://cs07.zedacloud.xyz/Dorothy%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
@@ -68,13 +68,13 @@ https://cs07.zedacloud.xyz/Sardar%202%20(2026)%20Tamil%C2%A0WEB-[CineSubz.co]-72
 https://cs03.zedacloud.xyz/Jailer%20(2023)%20Tamil%20WEBDL-%5BCineSubz.co%5D--720p.mp4?play=true
 
 #EXTINF:-1 media-type="movie" tvg-name="Jailer 2 (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/10/Jailer-2-2026-WEB.jpg" group-title="Sinhala Subtitle Movies",Jailer 2 (2026)
-https://cs07.zedacloud.xyz/Jailer%202%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/886/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Vaazha II: Biopic of a Billion Bros (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/05/1yLZ7kExd0UGGbaZW4LxmYD4OIf-scaled.webp" group-title="Sinhala Subtitle Movies",Vaazha II: Biopic of a Billion Bros (2026)
-https://cs06.zedacloud.xyz/Vaazha%20II%20Biopic%20of%20a%20Billion%20Bros%20(2026)%20Malayalam%20WEB-%5BCineSubz.co%5D-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/28/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Obsession (2026)" tvg-logo="https://cdn.prod.website-files.com/68221b5953c2915f47159690/6acc59e948b7572e144b3f94_6a3d1e1ad4caecf12fb55ae1_obsession-2026_9821a9676a.jpeg" group-title="Sinhala Subtitle Movies",Obsession (2026)
-https://cs06.zedacloud.xyz/Obsession%20(2025)%20English%20WEB-%5BCineSubz.co%5D-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/257/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Hope (2026)" tvg-logo="https://cinesubz.lk/wp-content/uploads/2026/10/bcK5naYzzfY0JBCgrPrsrbV6NO1.jpg" group-title="Sinhala Subtitle Movies",Hope (2026)
 https://cs07.zedacloud.xyz/Hope%20(2026)%20Korean%20WEB-[CineSubz.co]-720p.mp4?play=true
@@ -92,13 +92,13 @@ https://cs07.zedacloud.xyz/Mandaadi%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp
 https://cs07.zedacloud.xyz/Toxic%20(2026)%20Tamil%20Dub%20HC-HDRip-Leak-[CineSubz.co]-720p.mp4?play=true
 
 #EXTINF:-1 media-type="movie" tvg-name="Spider-Man: Brand New Day (2026)" tvg-logo="https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="Sinhala Subtitle Movies",Spider-Man: Brand New Day (2026)
-https://cs07.zedacloud.xyz/Spider-Man%20Brand%20New%20Day%20(2026)%20English%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/710/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Youth (2026)" tvg-logo="https://cinesubz.co/wp-content/uploads/2026/04/rNzk0jlGRPnvZ26On5xhTmLaQhO.jpg" group-title="Sinhala Subtitle Movies",Youth (2026)
 https://cs06.zedacloud.xyz/Youth%20(2026)%20Tamil%20WEB-%5BCineSubz.co%5D-720p.mp4?play=true
 
 #EXTINF:-1 media-type="movie" tvg-name="Bethlehem Kudumba Unit (2026)" tvg-logo="https://cinesubz.co/wp-content/uploads/2026/10/uaSZiH6yoGaVJcqzKtrfSkqDuHX.jpg" group-title="Sinhala Subtitle Movies",Bethlehem Kudumba Unit (2026)
-https://cs07.zedacloud.xyz/Bethlehem%20Kudumba%20Unit%20(2026)%20Malayalam%20WEB-DL-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/683/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Idhayam Murali (2026)" tvg-logo="https://m.media-amazon.com/images/M/MV5BOTE1NmM3ZTUtMWNmOS00ZDI5LThiZDQtYzIwY2Y4OWU3MGE5XkEyXkFqcGc@._V1_FMjpg_UY4800_.jpg" group-title="Sinhala Subtitle Movies",Idhayam Murali (2026)
 https://cs07.zedacloud.xyz/Idhayam%20Murali%20(2026)%C2%A0Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
@@ -113,10 +113,10 @@ https://cs45.zedacloud.xyz/Moana.2.2024.WEBRip-%5BCineSubz.co%5D-720p.mp4?play=t
 https://cs07.zedacloud.xyz/Magudam%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
 
 #EXTINF:-1 media-type="movie" tvg-name="Vishwanath and Sons (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/mLsvCffzpxxDwC7yVLJSLLjgzoq.jpg" group-title="Sinhala Subtitle Movies",Vishwanath and Sons (2026)
-https://cs07.zedacloud.xyz/Vishwanath%20and%20Sons%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/586/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="DC (2026)" tvg-logo="https://cinesubz.co/wp-content/uploads/2026/09/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg" group-title="Sinhala Subtitle Movies",DC (2026)
-https://cs07.zedacloud.xyz/DC%20(2026)%20Tamil%20WEB-[CineSubz.co]-720p.mp4?play=true
+https://bot.cinerustreams.com/dashstream/562/manifest.mpd
 
 #EXTINF:-1 media-type="movie" tvg-name="Hi (2026)" tvg-logo="https://cinesubz.co/wp-content/uploads/2026/09/9Vgmpa0tcCzkbXf9AY0zXrai1oi.jpg" group-title="Sinhala Subtitle Movies",Hi (2026)
 https://cs07.zedacloud.xyz/Hi%20(2026)%20Tamil%20WEB-DL-[CineSubz.co]-720p.mp4?play=true
