@@ -2660,6 +2660,9 @@ https://d126jq6a1mo2v5.cloudfront.net/rs/videos/1670/master.m3u8
 #              7. SINHALA DUBBED MOVIES
 # ========================================================
 
+#EXTINF:-1 media-type="movie" tvg-name="Hank Zipzer's Christmas Catastrophe (2016)" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/e256f6528b35c180b12b728963437d6459d02640a17ecabfdb5da7f5537760a0.jpg" group-title="Sinhala Dubbed Movies",Hank Zipzer's Christmas Catastrophe (2016)
+https://github.com/ctbimg1-alt/Mov/releases/download/v1/0000001.mp4
+
 #EXTINF:-1 media-type="movie" tvg-name="The Garfield Movie (2024)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ0OGMzZWEtNzM2NC00MDkwLWIwMDQtMTM0MmJhNTc1YmY3XkEyXkFqcGc@._V1_.jpg" group-title="Sinhala Dubbed Movies",The Garfield Movie (2024)
 https://cdn.sinhalacartoons.com/The-Garfield-Movie-2024/video.mp4
 
