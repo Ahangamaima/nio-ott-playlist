@@ -1838,22 +1838,22 @@ https://d126jq6a1mo2v5.cloudfront.net/rs/videos/627/hls/master.m3u8
 https://d126jq6a1mo2v5.cloudfront.net/rs/videos/1982/master.m3u8
 
 #EXTINF:-1 media-type="movie" tvg-name="Neera (2026)" tvg-logo="https://content.roopahala.com.au/uploads/thumbnail/2026/04/Neera_537x768.jpg" group-title="Sinhala Movies",Neera (2026)
-https://drive.usercontent.google.com/download?id=13oRcDek8rlI-eiGQNJyXq61W1dPSRY_3&export=download&confirm=t
+https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000007.720.mp4
 
 #EXTINF:-1 media-type="movie" tvg-name="Sura Detuwo (2026)" tvg-logo="https://i.ibb.co/XTcgmp1/image-2026-11-21-06-34-46-1.jpg" group-title="Sinhala Movies" nio-qualities="720p=https://github.com/ctbimg1-alt/Mov/releases/download/v2/0000002.mp4|480p=https://github.com/ctbimg1-alt/Mov/releases/download/v3/0000002.480.mp4",Sura Detuwo (2026)
 https://github.com/ctbimg1-alt/Mov/releases/download/v2/0000002.mp4
 
 #EXTINF:-1 media-type="movie" tvg-name="Devi Kusumasana (2025)" tvg-logo="https://content.roopahala.com.au/uploads/thumbnail/2026/09/Devi_Kusumasana_537x768.jpg" group-title="Sinhala Movies",Devi Kusumasana (2025)
-https://drive.usercontent.google.com/download?id=1RwtUww_GVeLe5SScoZuzMpsAL6BCa6Di&export=download&confirm=t
+https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000005.720.mp4
 
 #EXTINF:-1 media-type="movie" tvg-name="Kambili (2024)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMzM3YTJhZTAtZGQ4Ni00MmNkLTkzYTMtNjAwYzAwNTRiM2EyXkEyXkFqcGc@._V1_.jpg" group-title="Sinhala Movies",Kambili (2024)
-https://drive.usercontent.google.com/download?id=1lnziCdMAXPdaQ0BliIvL45mXWIWaZcJC&export=download&confirm=t
+https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000006.720.mp4
 
 #EXTINF:-1 media-type="movie" tvg-name="Tentigo : නෙළුම් කුළුණ (2023)" tvg-logo="https://i.ibb.co/hxFgtJJH/1461ddba-8b49-4e5a-b631-5a22b8a64f28.jpg" group-title="Sinhala Movies",Tentigo : නෙළුම් කුළුණ (2023)
-https://drive.usercontent.google.com/download?id=1wyXeq8Z2MyZGZ47_gA2Erk7RSWak9fDU&export=download&confirm=t
+https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000004.720.mp4
 
-#EXTINF:-1 media-type="movie" tvg-name="Underpants Thief (2021)" tvg-logo="https://content.roopahala.com.au/uploads/thumbnail/2025/04/Underpants_Thief_537x768.jpg" group-title="Sinhala Movies",Underpants Thief (2021)
-https://drive.usercontent.google.com/download?id=1p5dQ5RCkNR0rKOD_18nFfcrXu9VHn7at&export=download&confirm=t
+#EXTINF:-1 media-type="movie" tvg-name="Underpants Thief (2021)" tvg-logo="https://content.roopahala.com.au/uploads/thumbnail/2025/04/Underpants_Thief_537x768.jpg" group-title="Sinhala Movies" nio-qualities="720p=https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000003.720.mp4|480p=https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000003.480.mp4",Underpants Thief (2021)
+https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000003.720.mp4
 
 #EXTINF:-1 media-type="movie" tvg-name="Rookada Panchi (2020)" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/3992/source.webp" group-title="Sinhala Movies",Rookada Panchi (2020)
 https://d126jq6a1mo2v5.cloudfront.net/rs/videos/659/hls/master.m3u8
@@ -1862,7 +1862,7 @@ https://d126jq6a1mo2v5.cloudfront.net/rs/videos/659/hls/master.m3u8
 https://d126jq6a1mo2v5.cloudfront.net/rs/vods/736/hls/master.m3u8
 
 #EXTINF:-1 media-type="movie" tvg-name="Tsunami (2020)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMjE5MDFlOTYtYTViNy00MWMwLTkyNzYtMmQwYjJlZGNkNjZkXkEyXkFqcGc@._V1_.jpg" group-title="Sinhala Movies",Tsunami (2020)
-https://drive.usercontent.google.com/download?id=1SrgL3u4fl5B6T4l8EqsHGY21aId-PDTQ&export=download&confirm=t
+https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000008.720.mp4
 
 #EXTINF:-1 media-type="movie" tvg-name="President Super Star (2019)" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/3986/source.webp" group-title="Sinhala Movies",President Super Star (2019)
 https://d126jq6a1mo2v5.cloudfront.net/rs/videos/652/hls/master.m3u8
@@ -2663,8 +2663,8 @@ https://d126jq6a1mo2v5.cloudfront.net/rs/videos/1670/master.m3u8
 #              7. SINHALA DUBBED MOVIES
 # ========================================================
 
-#EXTINF:-1 media-type="movie" tvg-name="Hank Zipzer's Christmas Catastrophe (2016)" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/e256f6528b35c180b12b728963437d6459d02640a17ecabfdb5da7f5537760a0.jpg" group-title="Sinhala Dubbed Movies",Hank Zipzer's Christmas Catastrophe (2016)
-https://github.com/ctbimg1-alt/Mov/releases/download/v1/0000001.mp4
+#EXTINF:-1 media-type="movie" tvg-name="Hank Zipzer's Christmas Catastrophe (2016)" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/e256f6528b35c180b12b728963437d6459d02640a17ecabfdb5da7f5537760a0.jpg" group-title="Sinhala Dubbed Movies" nio-qualities="1080p=https://github.com/ctbimg1-alt/Mov/releases/download/v1/0000001.mp4|720p=https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000001.720.mp4",Hank Zipzer's Christmas Catastrophe (2016)
+https://github.com/ctbimg1-alt/Mov/releases/download/v4/0000001.720.mp4
 
 #EXTINF:-1 media-type="movie" tvg-name="The Garfield Movie (2024)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ0OGMzZWEtNzM2NC00MDkwLWIwMDQtMTM0MmJhNTc1YmY3XkEyXkFqcGc@._V1_.jpg" group-title="Sinhala Dubbed Movies",The Garfield Movie (2024)
 https://cdn.sinhalacartoons.com/The-Garfield-Movie-2024/video.mp4
